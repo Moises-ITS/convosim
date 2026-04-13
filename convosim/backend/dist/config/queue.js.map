@@ -1,0 +1,1 @@
+{"version":3,"file":"queue.js","sourceRoot":"","sources":["../../src/config/queue.ts"],"names":[],"mappings":";;;AAAA,mCAA+B;AAC/B,mCAAgC;AAOnB,QAAA,aAAa,GAAG,IAAI,cAAK,CAAkB,UAAU,EAAE;IAClE,UAAU,EAAE,aAAK;IACjB,iBAAiB,EAAE;QACjB,QAAQ,EAAE,CAAC;QACX,OAAO,EAAE,EAAE,IAAI,EAAE,aAAa,EAAE,KAAK,EAAE,IAAI,EAAE;QAC7C,gBAAgB,EAAE,GAAG;QACrB,YAAY,EAAE,EAAE;KACjB;CACF,CAAC,CAAC"}
